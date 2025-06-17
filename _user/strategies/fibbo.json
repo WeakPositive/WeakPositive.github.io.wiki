@@ -7,14 +7,14 @@
       "11": 0.005,
       "20": 0
     },
+    "stoploss": {
+      "stoploss": -0.136
+    },
     "trailing": {
       "trailing_stop": true,
       "trailing_stop_positive": 0.099,
       "trailing_stop_positive_offset": 0.178,
       "trailing_only_offset_is_reached": false
-    },
-    "max_open_trades": {
-      "max_open_trades": 100
     },
     "buy": {
       "buy_additional_indicator": "NONE",
@@ -45,10 +45,10 @@
       "use_max_drawdown_protection": false,
       "use_stop_protection": true
     },
-    "stoploss": {
-      "stoploss": -0.136
+    "max_open_trades": {
+      "max_open_trades": 8
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-06-08 12:13:18.222844+00:00"
+  "export_time": "2025-06-17 07:25:02.878027+00:00"
 }
